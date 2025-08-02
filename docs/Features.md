@@ -44,4 +44,4 @@ These additional features may be considered in future releases:
 
 ## 🚀 Summary
 
-Cooking Mama aims to be more than just a recipe app — it's a **full-featured meal planning ecosystem** tailored to modern users and families alike. Whether you're tracking health goals, managing meals, or sharing your favorite dishes, Cooking Mama empowers you to cook smarter, live healthier, and stay connected through food.
+Cooking Mama aims to be more than just a recipe app, it's a **full-featured meal planning ecosystem** tailored to modern users and families alike. Whether you're tracking health goals, managing meals, or sharing your favorite dishes, Cooking Mama empowers you to cook smarter, live healthier, and stay connected through food.
