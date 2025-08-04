@@ -1,0 +1,22 @@
+footer {
+    background-color: #fff5e6;
+    padding: 20px;
+}
+
+.footer {
+    font-weight: bold;
+    margin-top: 10px; 
+    text-align: center;
+}
+
+.footer_links {
+    font-weight: bold;
+    list-style-type: none;
+    font-size: bold;
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    gap: 30px;
+    margin-top: 10px;
+    justify-content: center;
+}

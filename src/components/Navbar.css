@@ -1,0 +1,81 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 20px;
+  background-color: #fff5e6; 
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'NTR', sans-serif;
+}
+
+.logo h1 {
+  font-size: 24px;
+  color: #ff6600;
+  margin-bottom: 0px;
+}
+
+.logo img {
+  height: 60px;
+  width: 60px;
+}
+
+.searchBar form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.searchBar input {
+  background-color: #ff6600;
+  padding: 8px;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-family: 'NTR', sans-serif;
+}
+
+.searchBar button {
+  padding: 8px 12px;
+  background-color: #ff6600;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: 'NTR', sans-serif;
+}
+
+.searchBar input::placeholder {
+    color: white;
+    opacity: 1;
+}
+
+.loginSignup {
+  display: flex;
+  gap: 15px;
+}
+
+.loginSignup button {
+  background-color: transparent;
+  border: 2px solid #ff6600;
+  border-radius: 5px;
+  padding: 8px 14px;
+  font-family: 'NTR', sans-serif;
+  font-weight: bold;
+  color: #ff6600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.loginSignup button:hover {
+  background-color: #ff6600;
+  color: white;
+}
