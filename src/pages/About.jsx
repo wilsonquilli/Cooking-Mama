@@ -1,6 +1,6 @@
 import Footer from "../components/Footer.jsx";
 import Navbar from "../components/Navbar.jsx";
-import './Home.css';
+import './About.css';
 import PlaceHolder from '../assets/Placeholder_Cooking_Mama_Logo.png';
 
 export default function Home() {

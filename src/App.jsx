@@ -1,6 +1,6 @@
 import Navbar from "./components/Navbar.jsx";
 import Footer from "./components/Footer.jsx";
-import Home from "./pages/Home.jsx";
+import About from "./pages/About.jsx";
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 
 function App() {
@@ -9,7 +9,7 @@ function App() {
     <>
     <Router>
       <Routes>
-        <Route path = "/" element = {<Home />} />     
+        <Route path = "/" element = {<About />} />     
       </Routes>
     </Router>
     </>
