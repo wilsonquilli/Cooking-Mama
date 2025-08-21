@@ -9,7 +9,7 @@ function MealPlanner() {
   const options = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
   const formattedDate = today.toLocaleDateString(undefined, options);
 
-  const [dayIndex, setDayIndex] = useState(0); // 0 = today
+  const [dayIndex, setDayIndex] = useState(0);
   const days = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
   const currentDay = days[(today.getDay() + dayIndex + 7) % 7];
 
