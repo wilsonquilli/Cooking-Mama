@@ -147,7 +147,7 @@ export default function Home() {
             I enjoy spending time with my family and friends, playing video games such as Call of Duty, watching and playing soccer/football, creating YouTube and TikTok videos with friends, and coding web applications like this one!
           </InfoBlock>
           <InfoBlock title="Certifications">
-            Meta Front-End Developer Professional Certificate
+            Meta Front-End Developer Professional Certificate. Issued by Meta, in August 2025.
           </InfoBlock>
 
           <InfoBlock title = "Contact">

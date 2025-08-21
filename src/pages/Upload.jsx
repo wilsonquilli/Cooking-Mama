@@ -5,7 +5,7 @@ function Upload() {
     return (
         <>
            <Navbar />
-
+            
            <Footer /> 
         </>
     );

@@ -1,0 +1,298 @@
+/* Meal Planner Page */
+
+.meal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: #f9f9f9;
+    border-bottom: 2px solid #eee;
+    flex-wrap: wrap;
+}
+
+.meal-header h2 {
+    font-size: 1.5rem;
+    margin: 0.5rem 0;
+}
+
+.quick-add {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.quick-add:hover {
+    background: #45a049;
+}
+
+.day-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1rem 2rem;
+    flex-wrap: wrap;
+}
+
+.day-nav h3 {
+    font-size: 1.25rem;
+    margin: 0.5rem 0;
+}
+
+.day-nav button {
+    background: #2196F3;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.day-nav button:hover {
+    background: #1976d2;;
+}
+
+.meal-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1rem;
+    padding: 1rem 2rem;
+}
+
+.card {
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 1rem;
+    text-align: center;
+    background: white;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card:hover {
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+    background: #fefefe;
+}
+
+.card input[type="text"],
+.card input[type="number"],
+.card input[type="file"] {
+    width: 90%;
+    margin: 0.5rem 0;
+    padding: 0.5rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.card img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    margin-top: 0.5rem;
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card img:hover {
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+}
+
+.meal-grid table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    margin: 1rem 2rem;
+    font-size: 0.9rem;
+}
+
+.meal-grid th, .meal-grid td {
+    border: 1px solid #ccc;
+    padding: 0.75rem;
+    text-align: center;
+}
+
+.meal-type {
+    font-weight: bold;
+    background: #f4f4f4;
+}
+
+.meal-cell {
+    overflow:hidden;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem;
+    min-height: 120px;
+    box-sizing: border-box;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.meal-cell:hover {
+    background: #f1faff;
+}
+
+.meal-cell p {
+    margin: 0.25rem 0;
+}
+
+.meal-cell img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 0.25rem;
+    transition: transform 0.3s;
+}
+
+.meal-cell img:hover {
+    transform: scale(1.1);
+}
+
+.add-meal-btn {
+    background: #2196F3;
+    color: white;
+    border: none;
+    padding: 0.25rem 0.5rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.add-meal-btn:hover {
+    background: #1976d2;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 0.3s;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+.modal {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    max-width: 450px;
+    width: 90%;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.25);
+    position: relative;
+    animation: slideIn 0.3s;
+}
+
+@keyframes slideIn {
+    from {transform: translateY(-50px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+}
+
+.modal-close {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: transparent;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.modal-close:hover {
+    color: red;
+}
+
+.modal input[type="text"],
+.modal input[type="number"],
+.modal input[type="file"] {
+    display: block;
+    width: 100%;
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.modal button {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.modal button:hover {
+    background: #45a049;
+}
+
+.planner-grocery-list {
+    background: #ff9800;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin: 2rem auto;
+    display: block;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.planner-grocery-list:hover {
+    background: #fb8c00;
+}
+
+@media (max-width: 768px) {
+    .meal-cards {
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    }
+
+    .day-nav {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .meal-grid table {
+        font-size: 0.8rem;
+    }
+
+    .meal-cell img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .card img {
+        width: 80px;
+        height: 80px;
+    }
+}
+
+@media (max-width: 480px) {
+    .meal-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .meal-header {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .quick-add {
+        width: 100%;
+    }
+}

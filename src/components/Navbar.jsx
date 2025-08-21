@@ -32,6 +32,8 @@ function Navbar() {
       <div className={`nav-links ${menuOpen ? 'active' : ''}`}>
         <Link to="/" onClick={() => setMenuOpen(false)}>About</Link>
         <Link to="/upload" onClick={() => setMenuOpen(false)}>Upload Recipes</Link>
+        <Link to = "/mealplanner" onClick = {() => setMenuOpen(false)}> Meal Planner </Link>
+        <Link to = "/grocerylist" onClick = {() => setMenuOpen(false)}> Grocery List </Link>
         <div className="searchBar">
           <form onSubmit={handleSearch}>
             <input
