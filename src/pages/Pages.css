@@ -297,3 +297,177 @@
         width: 100%;
     }
 }
+
+/* Grocery List Page */
+
+.gl-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between; 
+    padding: 20px;
+    gap: 20px; 
+}
+
+.gl-header img {
+    width: 500px;
+    height: 400px;
+}
+
+.gl-text {
+    display: flex;
+    flex-direction: column; 
+    align-items: flex-start;
+    max-width: 1000px; 
+}
+
+.gl-text h1 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.gl-text button {
+    padding: 10px 20px;
+    background: #ff6600;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    height: 50px;
+    width: 200px;
+}
+
+.gl-text button:hover {
+    background: #ed6103;
+}
+
+.grocery-list {
+    text-align: center;
+    padding: 20px;
+}
+
+.grocery-list h1 {
+    margin-bottom: 20px;
+}
+
+.grocery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.grocery-card {
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.2s, background 0.2s;
+    cursor: pointer;
+}
+
+.grocery-card:hover {
+    background: #e9ecef;
+    transform: scale(1.05);
+}
+
+.grocery-card img {
+    max-width: 60px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.grocery-buttons {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.grocery-buttons button {
+    padding: 10px 20px;
+    background: #ff6600;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    height: 50px;
+    width: 200px;
+}
+
+.grocery-buttons button:hover {
+    background: #ed6103;
+}
+
+@media (max-width: 600px) {
+    .grocery-grid {
+        grid-template-columns: 1fr 1fr; 
+    }
+
+    .grocery-card img {
+        max-width: 50px;
+    }
+
+    .grocery-buttons {
+        flex-direction: column;
+    }
+
+    .grocery-buttons button {
+        width: 100%;
+    }
+}
+
+.gl-suggestions {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.gl-suggestions h1 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.gl-suggestions p {
+    font-size: 1rem;
+    background: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 5px auto;
+    max-width: 300px;
+    transition: background 0.2s;
+    cursor: pointer;
+}
+
+.gl-suggestions p:hover {
+    background: #e9ecef;
+}
+
+.BackToMeal {
+    display: block;
+    margin: 40px auto 0 auto;
+    padding: 10px 20px;
+    background: #ff6600;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    height: 50px;
+    width: 200px;
+    margin-top: 40px;
+}
+
+.BackToMeal:hover {
+    background-color: #ed6103;
+}
