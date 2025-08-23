@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import Logo from '../assets/Placeholder_Cooking_Mama_Logo.png';
 import { Link } from 'react-router-dom';
-import './Navbar.css';
+import './Components.css';
 
 function Navbar() {
   const [query, setQuery] = useState('');
@@ -31,9 +31,11 @@ function Navbar() {
 
       <div className={`nav-links ${menuOpen ? 'active' : ''}`}>
         <Link to="/" onClick={() => setMenuOpen(false)}>About</Link>
-        <Link to="/upload" onClick={() => setMenuOpen(false)}>Upload Recipes</Link>
+        <Link to="/recipes" onClick={() => setMenuOpen(false)}>Recipes</Link>
         <Link to = "/mealplanner" onClick = {() => setMenuOpen(false)}> Meal Planner </Link>
         <Link to = "/grocerylist" onClick = {() => setMenuOpen(false)}> Grocery List </Link>
+        <Link to = "/nutritionhelper" onClick = {() => setMenuOpen(false)}> Nutrition Helper </Link>
+        <Link to = "/forums" onClick = {() => setMenuOpen(false)}> Forums </Link>
         <div className="searchBar">
           <form onSubmit={handleSearch}>
             <input

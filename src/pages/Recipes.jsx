@@ -1,7 +1,7 @@
 import Navbar from "../components/Navbar.jsx";
 import Footer from "../components/Footer.jsx";
 
-function Upload() {
+function Recipes() {
     return (
         <>
            <Navbar />
@@ -11,4 +11,4 @@ function Upload() {
     );
 }
 
-export default Upload
+export default Recipes

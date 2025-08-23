@@ -1,7 +1,8 @@
 import { motion } from "framer-motion";
 import Footer from "../components/Footer.jsx";
 import Navbar from "../components/Navbar.jsx";
-import './About.css';
+import './Pages.css';
+import { useNavigate } from "react-router-dom";
 import PlaceHolder from '../assets/Placeholder_Cooking_Mama_Logo.png';
 
 const InfoBlock = ({ title, children }) => (
@@ -18,31 +19,36 @@ const InfoBlock = ({ title, children }) => (
 );
 
 
-const FeatureLayer = ({ title, description, buttonText }) => (
-  <motion.section
-    className="layer"
-    initial={{ opacity: 0, y: 50 }}
-    whileInView={{ opacity: 1, y: 0 }}
-    viewport={{ once: true, amount: 0.3 }}
-    transition={{ duration: 0.6, ease: "easeOut" }}
-    aria-labelledby={`${title.toLowerCase().replace(/\s+/g, '-')}-title`}
-  >
-    <div className="layer_text">
-      <h3 id={`${title.toLowerCase().replace(/\s+/g, '-')}-title`}>{title}</h3>
-      <p>{description}</p>
-      <motion.button
-        whileHover={{ scale: 1.05, backgroundColor: "#ee9356" }}
-        whileTap={{ scale: 0.95 }}
-        className="feature-button"
-      >
-        {buttonText}
-      </motion.button>
-    </div>
-    <div className="layer_images">
-      <img src={PlaceHolder} alt={`${title} feature illustration`} />
-    </div>
-  </motion.section>
-);
+const FeatureLayer = ({ title, description, buttonText, link }) => {
+  const navigate = useNavigate();
+
+  return (
+    <motion.section
+      className="layer"
+      initial={{ opacity: 0, y: 50 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.3 }}
+      transition={{ duration: 0.6, ease: "easeOut" }}
+      aria-labelledby={`${title.toLowerCase().replace(/\s+/g, '-')}-title`}
+    >
+      <div className="layer_text">
+        <h3 id={`${title.toLowerCase().replace(/\s+/g, '-')}-title`}>{title}</h3>
+        <p>{description}</p>
+        <motion.button
+          whileHover={{ scale: 1.05, backgroundColor: "#ee9356" }}
+          whileTap={{ scale: 0.95 }}
+          className="feature-button"
+          onClick={() => navigate(link)}
+        >
+          {buttonText}
+        </motion.button>
+      </div>
+      <div className="layer_images">
+        <img src={PlaceHolder} alt={`${title} feature illustration`} />
+      </div>
+    </motion.section>
+  );
+};
 
 export default function Home() {
   return (
@@ -169,34 +175,37 @@ export default function Home() {
       <hr />
 
       <FeatureLayer
-        title="Upload Recipes"
-        description="Contribute your own culinary creations by uploading custom recipes, complete with ingredients, instructions, images, and tags."
-        buttonText="Upload Recipes!"
+        title="Recipes"
+        description="Contribute your own culinary creations by uploading custom recipes, complete with ingredients, instructions, images, and tags.
+        Bookmark and organize your favorite recipes for easy access, enabling a personalized digital cookbook experience."
+        buttonText="View Recipes!"
+        link = "/recipes"
       />
+
       <FeatureLayer
         title="Meal Planner"
         description="Invite family members to join a shared Family Plan using a unique family code. Collaboratively schedule meals for the week, such as planning dinners or special occasions together."
         buttonText="Plan Meals!"
+        link = "/mealplanner"
       />
       <FeatureLayer
         title="Grocery List"
         description="Automatically generate grocery lists based on selected recipes or meal plans, helping you stay organized while shopping."
         buttonText="Create List!"
+        link = "/grocerylist"
       />
-      <FeatureLayer
-        title="Save Recipes"
-        description="Bookmark and organize your favorite recipes for easy access, enabling a personalized digital cookbook experience."
-        buttonText="Save Recipes!"
-      />
+      
       <FeatureLayer
         title="Nutrition Helper"
         description="Track calories per recipe or meal to support users in meeting their nutritional and health goals. Log fasting windows, receive reminders, and monitor progress for various fasting schedules such as 16:8 or 5:2 protocols."
-        buttonText="Help Your Nutrition!"
+        buttonText= "Help Your Nutrition!"
+        link = "/nutritionhelper"
       />
       <FeatureLayer
         title="Forums"
         description="Engage with the Cooking Mama community by leaving comments on recipes, sharing tips, and joining discussions in dedicated forums."
         buttonText="Discuss!"
+        link = "/forums"
       />
       <hr />
       <Footer />
