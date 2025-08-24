@@ -30,7 +30,8 @@ function Navbar() {
       </div>
 
       <div className={`nav-links ${menuOpen ? 'active' : ''}`}>
-        <Link to="/" onClick={() => setMenuOpen(false)}>About</Link>
+        <Link to = "/" onClick = {() => setMenuOpen(false)}> Home </Link>
+        <Link to="/about" onClick={() => setMenuOpen(false)}>About</Link>
         <Link to="/recipes" onClick={() => setMenuOpen(false)}>Recipes</Link>
         <Link to = "/mealplanner" onClick = {() => setMenuOpen(false)}> Meal Planner </Link>
         <Link to = "/grocerylist" onClick = {() => setMenuOpen(false)}> Grocery List </Link>

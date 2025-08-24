@@ -3,6 +3,7 @@ import Footer from "../components/Footer.jsx";
 import Navbar from "../components/Navbar.jsx";
 import './Pages.css';
 import { useNavigate } from "react-router-dom";
+import HeaderQuote from "../components/HeaderQuote.jsx";
 import PlaceHolder from '../assets/Placeholder_Cooking_Mama_Logo.png';
 
 const InfoBlock = ({ title, children }) => (
@@ -54,6 +55,10 @@ export default function Home() {
   return (
     <>
       <Navbar />
+
+      <section>
+        <HeaderQuote pageKey = "about" button = "All About Me"/>
+      </section>
 
       <motion.header
         className="headers"

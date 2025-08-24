@@ -1,7 +1,7 @@
 import Navbar from "../components/Navbar.jsx";
 import Footer from "../components/Footer.jsx";
 import "./Pages.css";
-import Placeholder from "../assets/Placeholder_Cooking_Mama_Logo.png";
+import HeaderQuote from "../components/HeaderQuote.jsx";
 import FruitsIcon from "../assets/fruits.png";
 import VegetablesIcon from "../assets/vegetables.png";
 import GrainsIcon from "../assets/grains.png";
@@ -36,22 +36,11 @@ function GroceryList() {
         // Later: Open a modal or input field to add/edit items for this category
     };
 
-    const GroceryListQuotes = [
-
-    ];
-
     return (
         <>
             <Navbar />
-
-            <section>
-                <div className="gl-header">
-                    <img src={Placeholder} alt="groceries" />
-                    <div className="gl-text">
-                        <h1>"Plans are nothing; Planning is Everything" - Dwight D. Eisenhower</h1>
-                        <button>Create Grocery List Now!</button>
-                    </div>
-                </div>
+            <section className = "gl-intro">
+                <HeaderQuote pageKey = "groceryList" button = "Plan Now" />
             </section>
 
             <section className="grocery-list">

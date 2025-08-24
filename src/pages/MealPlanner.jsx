@@ -2,6 +2,7 @@ import Navbar from "../components/Navbar.jsx";
 import Footer from "../components/Footer.jsx";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import HeaderQuote from "../components/HeaderQuote.jsx";
 import "./Pages.css"; 
 
 function MealPlanner() {
@@ -45,6 +46,10 @@ function MealPlanner() {
   return (
     <>
       <Navbar />
+
+      <section>
+        <HeaderQuote pageKey = "mealplanner" button = "Plan Now!" />
+      </section>
 
       {/* Daily Card View */}
       <header className="meal-header">

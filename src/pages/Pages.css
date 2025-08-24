@@ -462,45 +462,8 @@ body {
 
 /* Grocery List Page */
 
-.gl-header {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between; 
-    padding: 20px;
-    gap: 20px; 
-}
-
-.gl-header img {
-    width: 500px;
-    height: 400px;
-}
-
-.gl-text {
-    display: flex;
-    flex-direction: column; 
-    align-items: flex-start;
-    max-width: 1000px; 
-}
-
-.gl-text h1 {
-    font-size: 1.5rem;
-    margin-bottom: 10px;
-}
-
-.gl-text button {
-    padding: 10px 20px;
-    background: #ff6600;
-    color: white;
-    border: none;
-    border-radius: 10px;
-    cursor: pointer;
-    height: 50px;
-    width: 200px;
-}
-
-.gl-text button:hover {
-    background: #ed6103;
+.gl-intro {
+    background-color: #faeed9;
 }
 
 .grocery-list {

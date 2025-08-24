@@ -1,6 +1,5 @@
 import Navbar from "../components/Navbar.jsx";
 import Footer from "../components/Footer.jsx";
-import Placeholder from "../assets/Placeholder_Cooking_Mama_Logo.png";
 import "./Pages.css";
 import Card from "../components/Card.jsx";
 import WeightIcon from "../assets/weight.png";
@@ -11,20 +10,15 @@ import ProteinsIcon from "../assets/proteins.png";
 import CarbsIcon from "../assets/carbs.png";
 import ExerciseIcon from "../assets/exercise.png";
 import SleepIcon from "../assets/sleep.png";
+import HeaderQuote from "../components/HeaderQuote.jsx";
 
 function NutritionHelper() {
     return(
         <>
             <Navbar />
                 <main>
-                    <section>
-                    <div className="nh-header">
-                            <img src={Placeholder} alt="Nutrition" />
-                                <div className="nh-text">
-                                    <h1> "Let food be thy medicine, and medicine be thy food." - Hippocrates </h1>
-                                        <button> Get Started! </button>
-                                </div>
-                        </div>
+                    <section className = "nh-intro">
+                        <HeaderQuote pageKey = "nutritionHelper" button = "Get Started" />
                     </section>
 
                     <section className = "nh-goals"> {/* Goals Card Section*/}

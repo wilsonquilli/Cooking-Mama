@@ -1,3 +1,4 @@
+import Home from "./pages/Home.jsx";
 import About from "./pages/About.jsx";
 import Recipes from "./pages/Recipes.jsx";
 import MealPlanner from "./pages/MealPlanner.jsx";
@@ -10,7 +11,8 @@ function App() {
   return (
     <Router>
       <Routes>
-        <Route path="/" element={<About />} />
+        <Route path = "/" element = {<Home />} />
+        <Route path="/about" element={<About />} />
         <Route path="/recipes" element={<Recipes />} />
         <Route path = "/mealplanner" element = {<MealPlanner /> } />
         <Route path = "/grocerylist" element = {<GroceryList />} />
