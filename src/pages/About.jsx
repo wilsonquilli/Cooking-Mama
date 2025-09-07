@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import Footer from "../components/Footer.jsx";
 import Navbar from "../components/Navbar.jsx";
 import './Pages.css';
+import about_pic from "../assets/about_pic.png.jpeg";
 import { useNavigate } from "react-router-dom";
 import HeaderQuote from "../components/HeaderQuote.jsx";
 import PlaceHolder from '../assets/Placeholder_Cooking_Mama_Logo.png';
@@ -91,11 +92,11 @@ export default function Home() {
 
       <hr />
 
-      <section className="about_section">
+      <section className="about_section" id = "about">
         <article className="about_creator">
           <motion.img
-            src={PlaceHolder}
-            alt="Cooking Mama Logo"
+            src={about_pic}
+            alt="Me and Katty (Mom)"
             className="about_img"
             initial={{ scale: 0.8, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
@@ -124,7 +125,14 @@ export default function Home() {
             <p>
               Cooking Mama represents a labor of love and dedication, and I sincerely hope you find value and enjoyment in using it.
             </p>
-            <p><strong>This project is lovingly dedicated to Katty Quilli.</strong></p>
+            <p>
+              <strong>
+                This project is lovingly dedicated to&nbsp; 
+                <span className="katty-quilli"> Katty Quilli
+                  <div className="heart"></div>
+                </span>.
+              </strong>
+            </p>
           </motion.div>
         </article>
 

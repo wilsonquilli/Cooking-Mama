@@ -264,13 +264,17 @@ footer {
     flex-direction: row;
     align-items: center;
     justify-content: space-between; 
-    padding: 20px;
-    gap: 20px; 
+    padding: 2%; 
+    gap: 2%; 
+    margin: 5% auto; 
+    max-width: 2000px; 
+    background-color: #fffaf0;   
 }
 
 .quote-image {
-    width: 500px;
-    height: 400px;
+    width: 100%;      
+    max-width: 500px;  
+    height: auto;      
     object-fit: cover;
     border-radius: 12px;
 }
@@ -278,27 +282,45 @@ footer {
 .quoteheader-text {
     display: flex;
     flex-direction: column; 
-    align-items: flex-start;
-    max-width: 1000px; 
-}
-
-.quote-text {
-    font-size: 1.5rem;
-    margin-bottom: 10px;
+    align-items: center; 
+    max-width: 1000px;
+    font-size: 2rem;
 }
 
 .quote-button {
-    padding: 10px 20px;
-    background: #ff6600;
-    color: white;
-    border: none;
-    border-radius: 10px;
-    cursor: pointer;
-    height: 50px;
-    width: 200px;
+    padding: 1rem 2rem;
+    width: 100%;       
+    max-width: 300px;
+    height: auto;
+    font-size: 1.5rem;
+    background: #ff6600; 
+    color: white; 
+    border: none; 
+    border-radius: 10px; 
+    cursor: pointer; 
+    height: 100px; 
+    width: 300px; 
+    font-size: 2rem; 
     transition: background 0.3s ease;
 }
 
 .quote-button:hover {
-    background: #ed6103;
+  background-color: #e45e04;
+  transform: scale(1.5);
+}
+
+@media (max-width: 768px) {
+    .quote {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .quote-text {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .quote-button {
+        width: 80%;
+    }
 }
