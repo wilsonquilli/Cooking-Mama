@@ -1,31 +1,17 @@
-import './Components.css';
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
+import Logo from '../assets/logo-face.png';
 
 function Footer() {
-const navigate = useNavigate();
-
-    return (
-        <footer>
-
-            <div className='footer'>
-                &copy; 2025 Cooking Mama | 
-                <span onClick={() => navigate('/privacy')} className = "footer-link"> Privacy </span> | 
-                <span onClick={() => navigate('/contact')} className = "footer-link"> Contact </span> |  
-                <a href="https://github.com/wilsonquilli" target="_blank" className="footer-link">
-                    GitHub
-                </a>
-            </div>
-
-            <div className = 'footer_links'>
-                <li onClick = {() => navigate('/recipes')}> Recipes </li>
-                <li onClick ={() => navigate('mealplanner')}> Meal Planner </li>
-                <li onClick = {() => navigate('grocerylist')}> Grocery List </li>
-                <li onClick = {() => navigate('nutritionhelper')}> Nutrition Helper </li>
-                <li onClick = {() => navigate('forums')}> Forums </li>
-            </div>
-            
-        </footer>
-    );
+  return (
+    <footer className="footer">
+      <p><img src={Logo} alt="" width="36" height="36" /> &copy; {new Date().getFullYear()} Cooking Mama</p>
+      <nav aria-label="Footer">
+        <Link to="/privacy">Privacy</Link>
+        <a href="mailto:wilo240105@gmail.com">Contact</a>
+        <a href="https://github.com/wilsonquilli" target="_blank" rel="noreferrer">GitHub</a>
+      </nav>
+    </footer>
+  );
 }
 
-export default Footer
+export default Footer;
